@@ -1,0 +1,6 @@
+{
+  "name": "BoursePulse India — Primary Market & IPO Intelligence Terminal",
+  "description": "Institutional-grade Indian Mainboard & SME IPO intelligence, DRHP/RHP extraction engine, T+1 shareholder quota arbitrage calculator, quantitative scoring, multi-PAN family allotment tracker, and Day 1 listing playbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
